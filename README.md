@@ -1,5 +1,5 @@
 ## Hi there 👋
-<img src="https://github.com/Br1Rdz/Classification_turtle/blob/main/LOGO.png"></img>
+<img src="https://github.com/Br1Rdz/Classification_turtle/blob/main/LOGO.png" alt="logo" width="300"/>
 
 <!--
 **Br1Rdz/Br1Rdz** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
